@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 Intern iOS developer <br/>
-You can write me https://t.me/Semyon_Dagosh 
+You can write me https://t.me/semon_dagosh 
 
 
 ## 🌐 Socials:
